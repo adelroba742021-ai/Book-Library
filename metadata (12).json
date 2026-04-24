@@ -1,0 +1,18 @@
+enter the of a book you own : tt
+enter the of a book you own (or press  enter to skip): pp
+
+ Your library: ['tt', 'pp']
+
+enter the nameof a book you wish to have in the future:lll
+enter the name of anther book you wish to have (or press enter to skip): pepe
+
+ Your wishlist: ['lll', 'pepe']
+
+enter the name of from your wishlist that you have acquired (or press enter to skip): pepe
+
+Updated library: ['tt', 'pp', 'pepe']
+Updated wishlist: ['lll']
+
+enter the name of a book  from your library you wish to donate(or press enter to skip): tt
+
+Final library after Donations: ['pp', 'pepe']
